@@ -4,7 +4,7 @@ const Q1 = () => {
   return (
     <div className='bg-green-700 h-screen w-screen flex items-center justify-between p-10'>
       
-      {/* LEFT SIDE (Question + Options) */}
+    
       <div className='text-white w-1/2'>
         <h1 className='text-2xl font-bold mb-4'>
           Display question one

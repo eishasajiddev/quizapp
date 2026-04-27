@@ -1,38 +1,45 @@
 import { useNavigate } from "react-router-dom";
-import ben10 from '../assets/ben10.png'
+import ben10 from "../assets/ben10.png";
+
 const StartQuiz = () => {
   const navigate = useNavigate();
 
   return (
-    <div className="h-screen flex">
+    <div className="h-screen w-screen flex relative overflow-hidden bg-green-700">
 
-      {/* Left - 1/3 */}
-     <div className="bg-amber-50 w-1/3 flex items-center justify-center rounded-r-[120px] overflow-hidden">
-  <h1 className="text-black text-2xl font-bold">
-  </h1>
-</div>
+      {/* LEFT BACKGROUND SHAPE */}
+      <div className="w-1/3 bg-amber-50 rounded-r-[140px] flex items-center justify-center shadow-2xl" />
 
-      {/* Right - 2/3 */}
-      <div className="bg-emerald-500 w-2/3 flex flex-col  items-center justify-center gap-4">
+      {/* RIGHT CONTENT */}
+      <div className="w-2/3 flex flex-col items-center justify-center text-center px-10">
 
-        <h2 className="text-black text-7xl text-bol font-bold">
+        <h2 className="text-white text-5xl md:text-7xl font-extrabold leading-tight drop-shadow-lg">
           If you know, <br />
           You Win!
         </h2>
 
+        <p className="text-green-100 mt-4 text-lg max-w-md">
+          Test your knowledge and challenge yourself with fun questions.
+        </p>
+
         <button
-          className="px-6 py-2 m-4 bg-emerald-800 text-white rounded shadow hover:bg-emerald-950 transition"
-          onClick={() => navigate("/Q1")}
+          onClick={() => navigate("/quiz")}
+          className="mt-8 px-8 py-3 bg-black text-white rounded-xl font-semibold hover:bg-gray-900 transition shadow-lg"
         >
           Start Quiz
         </button>
 
       </div>
-       <img
-    src={ben10} alt="ben10"
-    
-    className="absolute left-1/4 top-1/2 -translate-x-1/2 -translate-y-1/2 w-170 h-140 z-10"
-  />
+
+      {/* FLOATING CHARACTER IMAGE */}
+      <img
+        src={ben10}
+        alt="ben10"
+        className="absolute left-[30%] top-1/2 -translate-x-1/2 -translate-y-1/2 w-[420px] md:w-[500px] h-auto drop-shadow-2xl"
+      />
+
+      {/* SOFT GLOW EFFECT */}
+      <div className="absolute inset-0 bg-black/10 pointer-events-none" />
 
     </div>
   );
